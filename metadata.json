@@ -1,0 +1,6 @@
+{
+  "name": "Grafik Studio",
+  "description": "Plotly asosidagi interaktiv ma'lumotlar vizualizatsiyasi va mustaqil ish dashboardi — telefon va kompyuter uchun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
